@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart CVS Harmony | AI 매장 최적화 솔루션</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 사이드바 -->
+        <nav class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <h1>Smart CVS<br><span>Harmony</span></h1>
+            </div>
+            <ul class="nav-links">
+                <li class="active" id="nav-dashboard">대시보드</li>
+                <li id="nav-analytics">피플 애널리틱스</li>
+                <li id="nav-settings">시스템 설정</li>
+            </ul>
+            <div class="sidebar-footer">
+                <div class="status-badge">
+                    <span class="pulse"></span> Antigravity AI Active
+                </div>
+            </div>
+        </nav>
+
+        <!-- 메인 콘텐츠 -->
+        <main class="main-content">
+            <header>
+                <div class="header-left">
+                    <h2 id="page-title">매장 실시간 모니터링</h2>
+                    <p id="current-time">2026. 05. 02. 토요일 17:45:00</p>
+                </div>
+                <div class="header-right">
+                    <div class="store-select">
+                        <span>강남중앙점</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="content-grid">
+                <!-- 상단 카드 섹션 -->
+                <section class="status-cards">
+                    <div class="card glass">
+                        <h3>실시간 혼잡도</h3>
+                        <div class="stat-value" id="traffic-value">매우 높음</div>
+                        <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                    </div>
+                    <div class="card glass highlight">
+                        <h3>AI Auto-DJ</h3>
+                        <div class="bgm-info">
+                            <div class="music-disc" id="music-disc">🎵</div>
+                            <div class="music-text">
+                                <p class="track-name" id="track-name">Power Up Beat</p>
+                                <p class="track-genre" id="track-genre">Upbeat Pop (128 BPM)</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card glass accent">
+                        <h3>Hybrid Mode</h3>
+                        <div class="mode-status">
+                            <span class="mode-icon">🤖</span>
+                            <span class="mode-text" id="mode-text">유인 운영 (추천)</span>
+                        </div>
+                        <p class="mode-desc">피로도 분석 기반 최적화</p>
+                    </div>
+                </section>
+
+                <!-- 분석 결과 섹션 (Hidden by default or separate tab) -->
+                <section class="analytics-view hidden" id="analytics-section">
+                    <div class="analysis-card glass">
+                        <h3>📊 이중차분법(DiD) 분석 결과</h3>
+                        <img src="assets/did_analysis.png" alt="DiD Analysis" class="analysis-img">
+                        <p class="insight-text">BGM 도입과 무인화 비중 조정 이후, 통제군 대비 친절도가 약 12% 향상되었습니다.</p>
+                    </div>
+                    <div class="analysis-card glass">
+                        <h3>📈 생존분석 (Kaplan-Meier)</h3>
+                        <img src="assets/survival_analysis.png" alt="Survival Analysis" class="analysis-img">
+                        <p class="insight-text">'Optimal Mix' 환경에서의 근속 확률이 일반 환경 대비 35% 높게 나타났습니다.</p>
+                    </div>
+                </section>
+
+                <!-- 실시간 추천 로직 섹션 -->
+                <section class="dashboard-view" id="dashboard-section">
+                    <div class="main-chart glass">
+                        <h3>Antigravity 실시간 분석 엔진</h3>
+                        <div class="ai-logs" id="ai-logs">
+                            <div class="log-entry">[System] POS 데이터 분석 중...</div>
+                            <div class="log-entry">[AI] 고객 유입 급증 감지 (Target: +40%)</div>
+                            <div class="log-entry pulse-text">[Action] BGM 템포를 128 BPM으로 상향 조정합니다.</div>
+                        </div>
+                    </div>
+                    <div class="side-panel glass">
+                        <h3>근무자 컨디션</h3>
+                        <div class="gauge-container">
+                            <svg viewBox="0 0 100 50">
+                                <path d="M 10 50 A 40 40 0 0 1 90 50" fill="none" stroke="#333" stroke-width="8" />
+                                <path id="gauge-path" d="M 10 50 A 40 40 0 0 1 90 50" fill="none" stroke="url(#gradient)" stroke-width="8" stroke-dasharray="125.6" stroke-dashoffset="30" />
+                                <defs>
+                                    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#00f2fe" />
+                                        <stop offset="100%" stop-color="#4facfe" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <div class="gauge-value" id="fatigue-value">32%</div>
+                        </div>
+                        <p class="center-text">피로도: 정상</p>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
